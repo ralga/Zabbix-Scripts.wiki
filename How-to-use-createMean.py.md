@@ -12,6 +12,8 @@ You need to install pyzabbix :
 
 `pip install pyzabbix`
 
+***
+
 Also, you need to create a front-end user on which the script can connect.
 Then you can create a file `$HOME/.zbx.conf` and write : 
 
@@ -32,15 +34,17 @@ Allow the script to be executed :
 
 #`chmod 700 createMean.py`
 
+***
+
 The command to use is : 
 
 $`./createMean.py -k [itemKey] -T [TriggerName] -t[Tag] -v [Value to compare to]`
 
-The [itemKey] and the [TriggerName] can be incomplete.
+* The [itemKey] and the [TriggerName] can be incomplete.
+* The [Tag] must be unique, it will be used to check if the script has already created the trigger before.
+* The [Value] can be an integer or a MACRO if defined in the context.
 
-The [Tag] must be unique, it will be used to check if the script has already created the trigger before.
-
-The [Value] can be an integer or a MACRO if defined in the context.
+***
 
 With the `-O` option, you can decide to override already existing trigger.
 
