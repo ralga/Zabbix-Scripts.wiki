@@ -42,6 +42,10 @@ The [Tag] must be unique, it will be used to check if the script has already cre
 
 The [Value] can be an integer or a MACRO if defined in the context.
 
+With the `-O` option, you can decide to override already existing trigger.
+
+With the `-N` option, you can check what modifications will be made without actually doing any changes in Zabbix.
+
 Also, if you need help, you can use `./createMean.py -h ` to check the parameters
 
 ## Example
