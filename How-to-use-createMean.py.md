@@ -1,4 +1,3 @@
-# How to use createMean.py
 
 ## Purpose
 When using Zabbix discovery, I noticed that when monitoring with SNMP stuff like CPU or memory, we have a trigger on each item. 
