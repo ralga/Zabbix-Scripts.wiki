@@ -2,7 +2,7 @@
 ## Purpose
 When using Zabbix discovery, I noticed that when monitoring with SNMP stuff like CPU or memory, we have a trigger on each item. 
 But I don't want to have a trigger on each core of the CPU or one trigger for physical memory, one for swap, one for virtual memory. It makes far too many false alarms.
-So this script is there to create a mean trigger for several similar items and disable the linked triggers.
+So this script is there to create one calculated mean item and one unique trigger for this item.
 This way, we have only one alarm for several items on discovery.
 
 And of course, because we don't want to search for every host with the right item, it will search them automatically.
@@ -53,4 +53,4 @@ With the `-N` option, you can check what modifications will be made without actu
 Also, if you need help, you can use `./createMean.py -h ` to check the parameters
 
 ## Example
-Please check the file `scripts/meanProc&Mem` if you want to see an example.
+Please check the file `scripts/meanProcessorMemory` if you want to see an example.
